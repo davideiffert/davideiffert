@@ -10,5 +10,6 @@ I spent years as a web developer before I became a pastor. These days I build sm
 - [check-it](https://github.com/davideiffert/check-it) - Claude Code tells you what it changed. Check it tells you where to look.
 - [tombstone-check](https://github.com/davideiffert/tombstone-check) - finds the one-off "don't do this" rules your agent left behind in AGENTS.md and CLAUDE.md.
 - [apple-calendar-helper](https://github.com/davideiffert/apple-calendar-helper) - lets AI agents use the calendars already on your Mac.
+- [nothing-broke](https://github.com/davideiffert/nothing-broke) - a self-hosted watcher for scheduled automations. Notices what quietly broke.
 
 All MIT. Issues and ideas are welcome, no pressure.
